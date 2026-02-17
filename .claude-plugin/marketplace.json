@@ -1,0 +1,28 @@
+{
+  "name": "cc-visualization-skills",
+  "owner": {
+    "name": "TJ Boudreaux",
+    "email": "tj@tjboudreaux.com"
+  },
+  "metadata": {
+    "description": "Visualization Skills for Claude Code - Mermaid diagrams, ASCII architecture maps, workflow blueprints, state machines, CLI cheatsheets, and retro templates",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "visualization-skills",
+      "source": "./",
+      "description": "6 visualization skills for creating Mermaid diagrams, ASCII architecture maps, workflow blueprints, state machine storyboards, CLI cheatsheets, and retrospective templates",
+      "version": "1.0.0",
+      "category": "productivity",
+      "tags": [
+        "visualization",
+        "diagrams",
+        "mermaid",
+        "ascii",
+        "architecture",
+        "documentation"
+      ]
+    }
+  ]
+}

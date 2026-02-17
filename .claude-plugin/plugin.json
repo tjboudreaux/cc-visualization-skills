@@ -1,0 +1,22 @@
+{
+  "name": "visualization-skills",
+  "description": "6 Visualization Skills for Claude Code - Mermaid diagrams, ASCII architecture, workflows, state machines, cheatsheets, and retro templates",
+  "version": "1.0.0",
+  "author": {
+    "name": "TJ Boudreaux",
+    "url": "https://github.com/tjboudreaux"
+  },
+  "homepage": "https://github.com/tjboudreaux/cc-visualization-skills",
+  "repository": "https://github.com/tjboudreaux/cc-visualization-skills",
+  "license": "MIT",
+  "keywords": [
+    "visualization",
+    "mermaid",
+    "diagrams",
+    "ascii-art",
+    "architecture",
+    "workflows",
+    "state-machines",
+    "cheatsheets"
+  ]
+}
